@@ -1,0 +1,1 @@
+The chatbot, using RAG (Retrieval-Augmented Generation) technology, transforms a static corporate ESG report into a dynamic, interactive knowledge base. This model, grounded in a specific knowledge source (Klarna’s ESG report 2020), provides users with precise and evidence-based answers. 
